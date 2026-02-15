@@ -1,0 +1,16 @@
+{
+  "name": "set-function-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/set.tests.js"
+  },
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
